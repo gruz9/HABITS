@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>습관 체크 - 연속 달성 기록</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <section class="hero">
+      <h1>오늘 지킨 습관</h1>
+      <div class="big" id="big">0/0</div>
+      <p class="basis" id="basis" aria-live="polite"></p>
+      <p class="basis" id="week"></p>
+      <form id="form">
+        <label for="name" hidden>습관 이름</label>
+        <input id="name" type="text" maxlength="30" placeholder="예: 물 2L 마시기" autocomplete="off">
+        <button class="add" type="submit">습관 추가</button>
+      </form>
+      <p class="err" id="err" role="alert"></p>
+    </section>
+
+    <div id="area"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
